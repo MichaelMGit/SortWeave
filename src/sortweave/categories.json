@@ -1,0 +1,202 @@
+[
+  {
+    "id": "utenze",
+    "path": "Home/Utilities",
+    "description": "Household electricity, gas, water and internet bills."
+  },
+  {
+    "id": "condominio",
+    "path": "Home/Condominium",
+    "description": "Condominium fees, accounts, meetings and management notices."
+  },
+  {
+    "id": "immobili",
+    "path": "Home/Property",
+    "description": "Property deeds, land registry records, floor plans and energy certificates."
+  },
+  {
+    "id": "affitti",
+    "path": "Home/Rentals",
+    "description": "Rental agreements, rent payments and tenancy correspondence."
+  },
+  {
+    "id": "manutenzione",
+    "path": "Home/Maintenance",
+    "description": "Work, repairs and estimates explicitly concerning a home or domestic systems."
+  },
+  {
+    "id": "acquisti",
+    "path": "Purchases/Receipts",
+    "description": "Receipts and purchase confirmations for goods or services."
+  },
+  {
+    "id": "garanzie",
+    "path": "Purchases/Warranties",
+    "description": "Product warranties, returns and customer-support claims."
+  },
+  {
+    "id": "abbonamenti",
+    "path": "Purchases/Subscriptions",
+    "description": "Software, streaming and digital-service subscriptions and renewals."
+  },
+  {
+    "id": "banche",
+    "path": "Finance/Banking",
+    "description": "Bank statements, payment cards and bank correspondence."
+  },
+  {
+    "id": "pagamenti",
+    "path": "Finance/Payments",
+    "description": "Bank-transfer confirmations, deposits and money transfers."
+  },
+  {
+    "id": "investimenti",
+    "path": "Finance/Investments",
+    "description": "Statements for securities, funds and other financial investments."
+  },
+  {
+    "id": "fisco",
+    "path": "Finance/Taxes",
+    "description": "Tax returns, withholding certificates, tax payment forms and tax notices."
+  },
+  {
+    "id": "assicurazioni",
+    "path": "Finance/Insurance",
+    "description": "Life, health or home insurance; use the dedicated category for vehicles."
+  },
+  {
+    "id": "finanziamenti",
+    "path": "Finance/Loans",
+    "description": "Mortgages, loans, instalments and repayment schedules."
+  },
+  {
+    "id": "lavoro",
+    "path": "Work/Documents",
+    "description": "Meeting minutes, projects and professional correspondence."
+  },
+  {
+    "id": "buste_paga",
+    "path": "Work/Payslips",
+    "description": "Payslips and salary statements."
+  },
+  {
+    "id": "candidature",
+    "path": "Work/Applications",
+    "description": "CVs, job applications, cover letters and interviews."
+  },
+  {
+    "id": "previdenza",
+    "path": "Work/Pensions",
+    "description": "Pension statements, contributions and social-security correspondence."
+  },
+  {
+    "id": "scuola",
+    "path": "Education/School_University",
+    "description": "Enrolment, examinations and school or university materials."
+  },
+  {
+    "id": "formazione",
+    "path": "Education/Courses",
+    "description": "Programmes and materials for courses outside school or university."
+  },
+  {
+    "id": "certificazioni",
+    "path": "Education/Qualifications",
+    "description": "Diplomas, course certificates and professional qualifications."
+  },
+  {
+    "id": "salute",
+    "path": "Health/Reports",
+    "description": "Medical examination results, laboratory reports and diagnoses."
+  },
+  {
+    "id": "ricette_mediche",
+    "path": "Health/Prescriptions",
+    "description": "Medication prescriptions and referrals for examinations or appointments."
+  },
+  {
+    "id": "visite_mediche",
+    "path": "Health/Appointments",
+    "description": "Healthcare appointment bookings and confirmations."
+  },
+  {
+    "id": "identita",
+    "path": "Personal/Identity",
+    "description": "Identity cards, passports, driving licences and health cards."
+  },
+  {
+    "id": "certificati",
+    "path": "Personal/Certificates",
+    "description": "Birth, residence and civil-status certificates."
+  },
+  {
+    "id": "contratti",
+    "path": "Personal/Contracts",
+    "description": "Agreements with no explicit domain, including maintenance contracts without home or vehicle context."
+  },
+  {
+    "id": "corrispondenza",
+    "path": "Personal/Correspondence",
+    "description": "Personal letters and correspondence without a more specific category."
+  },
+  {
+    "id": "veicoli",
+    "path": "Vehicles/Documents",
+    "description": "Vehicle registration documents, ownership transfers and vehicle tax records."
+  },
+  {
+    "id": "assicurazione_veicoli",
+    "path": "Vehicles/Insurance",
+    "description": "Insurance policies and correspondence for cars, motorcycles and other vehicles."
+  },
+  {
+    "id": "manutenzione_veicoli",
+    "path": "Vehicles/Maintenance",
+    "description": "Vehicle servicing, inspections and repair reports."
+  },
+  {
+    "id": "prenotazioni_viaggio",
+    "path": "Travel/Reservations",
+    "description": "Hotel, accommodation and vehicle-hire reservations for travel."
+  },
+  {
+    "id": "biglietti_viaggio",
+    "path": "Travel/Tickets",
+    "description": "Plane, train, ferry and bus tickets and boarding passes."
+  },
+  {
+    "id": "eventi",
+    "path": "Leisure/Events",
+    "description": "Tickets and reservations for concerts, cinema, museums and shows."
+  },
+  {
+    "id": "sport",
+    "path": "Leisure/Sports",
+    "description": "Gym memberships, sports registrations and sporting activities."
+  },
+  {
+    "id": "manuali",
+    "path": "Technology/Manuals",
+    "description": "Instruction manuals and technical specifications for products or software."
+  },
+  {
+    "id": "ricette_cucina",
+    "path": "Cooking/Recipes",
+    "description": "Cooking recipes with ingredients and preparation instructions."
+  },
+  {
+    "id": "appunti",
+    "path": "Personal/Notes",
+    "description": "Personal notes and lists without a more specific category."
+  },
+  {
+    "id": "immagini",
+    "path": "Images",
+    "description": "Photographs, drawings and screenshots without a more specific document category."
+  },
+  {
+    "id": "altro",
+    "path": "Needs_review",
+    "description": "Insufficient content or no clear category; manual review is required."
+  }
+]

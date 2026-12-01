@@ -1,0 +1,14 @@
+.venv/
+.tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+demo-work/
+.sortweave/
+artifacts/
+*.lnk
+SortWeave.app/

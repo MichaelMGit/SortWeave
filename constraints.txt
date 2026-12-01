@@ -1,0 +1,12 @@
+# Dependency versions used for the Windows validation record.
+# Install with: python -m pip install -c constraints.txt -e ".[dev]"
+pypdf==6.21.4
+Pillow==12.3.0
+defusedxml==0.7.1
+pytest==9.2.0
+ruff==0.17.4
+colorama==0.4.6
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
+Pygments==2.21.0
